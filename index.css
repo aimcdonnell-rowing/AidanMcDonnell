@@ -1,0 +1,169 @@
+body{
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+}
+
+h1, h2, h3{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+}
+
+/* TITLE SECTION */
+#title{
+  background-color: #14213d;
+  color: #fff;
+  text-align: left;
+}
+
+.container-fluid{
+  padding: 3% 10%;
+}
+
+.big-heading{
+  font-size: 3rem;
+  line-height: 1.2;
+}
+
+.title-sub{
+  font-size: 1.1rem;
+  opacity: 0.92;
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.title-row{
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.download-button{
+  margin: 5% 3% 5% 0;
+}
+
+/* NAVBAR */
+.navbar{
+  padding: 0 0 2.5rem;
+}
+
+.navbar-brand{
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff !important;
+}
+
+.navbar .nav-link{
+  color: rgba(255,255,255,0.85) !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover{
+  color: #fca311 !important;
+}
+
+/* Title image */
+.title-image{
+  width: 70%;
+  max-width: 320px;
+  border-radius: 18px;
+  border: 2px solid rgba(255,255,255,0.12);
+}
+
+.img-note{
+  margin-top: 0.75rem;
+  opacity: 0.75;
+  font-size: 0.9rem;
+}
+
+/* FEATURES */
+#features{
+  padding: 6% 10%;
+  background-color: #fff;
+}
+
+.feature-box{
+  padding: 3%;
+}
+
+/* Feature images */
+.feature-img{
+  width: 100%;
+  max-width: 240px;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.10);
+  background: #fff;
+}
+
+/* Skills page images */
+.skills-img{
+  width: 100%;
+  max-width: 520px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-top: 1rem;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+
+/* PROJECTS NAMED PRICING */
+#pricing{
+  padding: 6% 10%;
+  background-color: #f6f8fb;
+}
+
+.projects-section{
+  padding: 6% 10%;
+  background-color: #f6f8fb;
+}
+
+.intro-pricing{
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-column{
+  padding: 3% 2%;
+}
+
+.pricing-header{
+  font-size: 1.6rem;
+}
+
+/* CTA */
+#cta{
+  background-color: #0b1320;
+  color: #fff;
+  padding: 6% 10%;
+}
+
+.cta-heading{
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* FOOTER */
+.footer{
+  padding: 3% 10%;
+  background: #ffffff;
+  color: rgba(0,0,0,0.6);
+}
+
+.footer-links a{
+  color: rgba(0,0,0,0.6);
+  font-weight: 600;
+}
+
+.footer-links a:hover{
+  color: #14213d;
+  text-decoration: none;
+}
+
+.footer .dot{
+  margin: 0 0.45rem;
+  opacity: 0.75;
+}
+
